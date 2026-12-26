@@ -2,7 +2,9 @@
 
 Free open-source media player for Windows that plays nearly every video and audio format without extra codecs
 
-[![Install on Windows](screenshots/btn_download.png)](#)
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 VLC Media Player 2026 is the current Windows build of VideoLAN's open-source player, version 3.0.24 Vetinari, published on 22 September 2026. It is the largest security release the project has done: more than 130 vulnerabilities were closed across the player and its bundled libraries, and the internal FFmpeg engine moved from 4.4 to 8.1.2, which improves decoding for dozens of formats. Every codec sits inside the package, so MKV, MP4, AVI, FLAC, MP3 and much rarer files open right after install, with no codec pack to fetch and no advertising in the player.
 
@@ -19,6 +21,10 @@ The same build also ships for Windows ARM64, a target the project has published 
 ![VLC Toolbar Editor dialog for customizing the main control bar](screenshots/vlc_toolbar_editor.png)
 
 ![VLC Simple Preferences dialog on the Interface settings tab](screenshots/vlc_preferences.png)
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## What's inside
 
@@ -83,6 +89,10 @@ Completely. Playback, conversion, ripping and streaming need no account, no inte
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official VideoLAN release. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## License
 

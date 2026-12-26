@@ -4,11 +4,11 @@ Free open-source media player for Windows that plays nearly every video and audi
 
 [![Install on Windows](screenshots/btn_download.png)](#)
 
-VLC Media Player 2026 is the current Windows build of VideoLAN's open-source player, version 3.0.24 Vetinari, published on 22 September 2026. It is the largest security release the project has done: more than 130 vulnerabilities were closed across the player and its bundled libraries, and the internal FFmpeg engine moved from 4.4 to 8.1.2, which improves decoding for dozens of formats. Every codec sits inside the package, so MKV, MP4, AVI, FLAC, MP3 and much rarer files open right after install. No codec packs, no prompts, no ads.
+VLC Media Player 2026 is the current Windows build of VideoLAN's open-source player, version 3.0.24 Vetinari, published on 22 September 2026. It is the largest security release the project has done: more than 130 vulnerabilities were closed across the player and its bundled libraries, and the internal FFmpeg engine moved from 4.4 to 8.1.2, which improves decoding for dozens of formats. Every codec sits inside the package, so MKV, MP4, AVI, FLAC, MP3 and much rarer files open right after install, with no codec pack to fetch and no advertising in the player.
 
 The same window also handles internet radio and podcasts, casting to a Chromecast, ripping CDs and DVDs, converting between formats, and recording the screen or a webcam. The 3.0.24 build adds ATRAC3/ATRAC9 decoding, CEA-708 closed captions in MP4, SRT listener mode and NV12 DirectShow capture on Windows, plus a fix for slow startup after a daylight-saving change.
 
-This repository holds a Windows package put together by independent maintainers: system requirements, a feature tour, the steps from installer to playback, screenshots of the real interface and a short FAQ. The button above leads to our own download page.
+The same build also ships for Windows ARM64, a target the project has published since 3.0.22. What sits behind the button above comes from our own download page.
 
 ## Screenshots
 
@@ -62,7 +62,7 @@ This repository holds a Windows package put together by independent maintainers:
 
 ### Is VLC Media Player really free?
 
-Yes. It comes from the non-profit VideoLAN project and carries no ads, no tracking and no paid tiers. The Windows package in this repository is assembled by independent maintainers, and the button above leads to our own download page.
+Yes. It comes from the non-profit VideoLAN project and carries no ads, no tracking and no paid tiers.
 
 ### Do I need codec packs to play my files?
 

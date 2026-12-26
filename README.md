@@ -1,6 +1,11 @@
-# VLC Media Player 2026
-
-Free open-source media player for Windows that plays nearly every video and audio format without extra codecs
+<p align="center"><img src="screenshots/logo.png" alt="VLC Media Player 2026 logo" width="96"></p>
+<h1 align="center">VLC Media Player 2026</h1>
+<p align="center">Free open-source media player for Windows that plays nearly every video and audio format without extra codecs</p>
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
+  <img alt="Version" src="https://img.shields.io/badge/version-3.0.24-informational">
+</p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -66,25 +71,40 @@ The same build also ships for Windows ARM64, a target the project has published 
 
 ## FAQ
 
-### Is VLC Media Player really free?
+<details>
+<summary>Is VLC Media Player really free?</summary>
 
 Yes. It comes from the non-profit VideoLAN project and carries no ads, no tracking and no paid tiers.
 
-### Do I need codec packs to play my files?
+</details>
+
+<details>
+<summary>Do I need codec packs to play my files?</summary>
 
 No. All common audio and video codecs are compiled into the player, so a fresh install opens MKV, MP4, AVI, MOV, FLAC and most other formats immediately.
 
-### What is new in VLC 3.0.24?
+</details>
+
+<details>
+<summary>What is new in VLC 3.0.24?</summary>
 
 Released on 22 September 2026, it is the biggest security update in VLC's history: over 130 fixes, FFmpeg upgraded to 8.1.2, ATRAC3/ATRAC9 decoding, CEA-708 captions in MP4, SRT listener mode and a fix for slow Windows startup after DST changes.
 
-### Can VLC play 4K and HDR video smoothly?
+</details>
+
+<details>
+<summary>Can VLC play 4K and HDR video smoothly?</summary>
 
 Yes, when hardware decoding is available. VLC 3.x enables GPU-accelerated decoding by default, so modern CPUs and GPUs handle 4K, 8K, 10-bit and HDR content without stutter.
 
-### Does VLC work offline and without registration?
+</details>
+
+<details>
+<summary>Does VLC work offline and without registration?</summary>
 
 Completely. Playback, conversion, ripping and streaming need no account, no internet connection and no telemetry. The installer runs offline and updates are optional.
+
+</details>
 
 ## Notes
 

@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="VLC Media Player 2026 logo" width="96"></p>
 <h1 align="center">VLC Media Player 2026</h1>
 <p align="center">Free open-source media player for Windows that plays nearly every video and audio format without extra codecs</p>
+<p align="center"><b>VLC Media Player 2026 3.0.24 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -105,6 +106,14 @@ Yes, when hardware decoding is available. VLC 3.x enables GPU-accelerated decodi
 Completely. Playback, conversion, ripping and streaming need no account, no internet connection and no telemetry. The installer runs offline and updates are optional.
 
 </details>
+
+<details>
+<summary>Where can I download VLC Media Player 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the VLC Media Player 2026 3.0.24 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: vlc 2026 free download, vlc 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

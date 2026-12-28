@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="VLC Media Player 2026 logo" width="96"></p>
 <h1 align="center">VLC Media Player 2026</h1>
 <p align="center">Free open-source media player for Windows that plays nearly every video and audio format without extra codecs</p>
-<p align="center"><b>VLC Media Player 2026 3.0.24 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>VLC Media Player 2026 3.0.24 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-3.0.24-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,19 +22,20 @@ The same build also ships for Windows ARM64, a target the project has published 
 
 ## Screenshots
 
-![VLC Media Player main window with the classic cone idle screen and playback toolbar](screenshots/vlc_main_window.png)
+![VLC Media Player main window with the classic cone idle screen and playback toolbar](screenshots/vlc-2026-1.png)
 
-![VLC playback window with the right-click subtitle track menu open over a playing movie](screenshots/vlc_subtitle_menu.png)
+![VLC playback window with the right-click subtitle track menu open over a playing movie](screenshots/vlc-2026-3.png)
 
-![VLC Toolbar Editor dialog for customizing the main control bar](screenshots/vlc_toolbar_editor.png)
+![VLC Toolbar Editor dialog for customizing the main control bar](screenshots/vlc-2026-4.png)
 
-![VLC Simple Preferences dialog on the Interface settings tab](screenshots/vlc_preferences.png)
+![VLC Simple Preferences dialog on the Interface settings tab](screenshots/vlc-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - Every popular codec is bundled into the installer. MPEG, H.264, HEVC, AV1, DivX, MP3, FLAC, AAC, MKV, MP4, AVI, WebM and obscure legacy formats all open without a codec pack.
 - GPU decoding is on by default in the 3.0 line through DirectX Video Acceleration. That keeps the CPU quiet during 4K and 8K playback and covers 10-bit and HDR material.
@@ -43,7 +46,14 @@ The same build also ships for Windows ARM64, a target the project has published 
 - Subtitles load from SubRip, SSA, VobSub and WebVTT files, internal or external. Multiple audio tracks, per-track sync and on-the-fly audio and video effects are included.
 - The Qt interface is skinnable with an editable toolbar, a dark palette, extensions and Lua skins from addons.videolan.org. VideoLAN puts no advertising in it.
 
-## How it works
+## What's new in 3.0.24
+
+- **Plays everything out of the box**
+- **Hardware-accelerated decoding**
+- **Disc playback and ripping**
+- **Streaming and Chromecast**
+
+## How to install
 
 1. Press the download button on this page and save the installer for your Windows edition, 32-bit or 64-bit, from the landing page.
 2. Run the setup, pick the interface language and components, and let the wizard finish. The whole install takes under a minute.
@@ -122,6 +132,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: vlc 2026 · vlc 2026 free download · vlc 2026 full version · vlc 2026 offline installer · vlc 2026 windows 11 · vlc 2026 windows 10 · vlc 2026 setup · vlc 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

@@ -36,7 +36,6 @@ The same build also ships for Windows ARM64, a target the project has published 
 
 ## Features
 
-
 - Every popular codec is bundled into the installer. MPEG, H.264, HEVC, AV1, DivX, MP3, FLAC, AAC, MKV, MP4, AVI, WebM and obscure legacy formats all open without a codec pack.
 - GPU decoding is on by default in the 3.0 line through DirectX Video Acceleration. That keeps the CPU quiet during 4K and 8K playback and covers 10-bit and HDR material.
 - DVD-Video, Video CD, Audio CD and Blu-ray discs with BD-J menus play straight from the drive, and VLC can rip tracks or convert a disc to files.
@@ -124,7 +123,6 @@ Use the download button on this page — it opens the VLC Media Player 2026 3.0.
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official VideoLAN release. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -132,9 +130,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_vlc"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: vlc 2026 · vlc 2026 free download · vlc 2026 full version · vlc 2026 offline installer · vlc 2026 windows 11 · vlc 2026 windows 10 · vlc 2026 setup · vlc 2026 x64*
 
 ## Credits
 

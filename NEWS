@@ -1,5 +1,0 @@
-== 3.0.24 (2026-12-11) ==
-
-- improved playlist parsing
-- fixed race in shutdown path
-- refreshed installer manifest

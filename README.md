@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="VLC Media Player 2026 logo" width="96"></p>
-<h1 align="center">VLC Media Player 2026 — Free Download for Windows 10 and 11</h1>
+<h1 align="center">VLC Media Player 3.0.24 for Windows 10 and 11 — Installer or Portable ZIP</h1>
 <p align="center">Free open-source media player for Windows that plays nearly every video and audio format without extra codecs</p>
-<p align="center"><b>VLC Media Player 2026 3.0.24 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><b>VLC Media Player 2026 3.0.24 — free download for Windows 10 and 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.videolan.org/vlc/download-windows.html">videolan.org/vlc/download-windows.html</a></p>
 
 VLC Media Player 2026 is the current Windows build of VideoLAN's open-source player, version 3.0.24 Vetinari, published on 22 September 2026. It is the largest security release the project has done: more than 130 vulnerabilities were closed across the player and its bundled libraries, and the internal FFmpeg engine moved from 4.4 to 8.1.2, which improves decoding for dozens of formats. Every codec sits inside the package, so MKV, MP4, AVI, FLAC, MP3 and much rarer files open right after install, with no codec pack to fetch and no advertising in the player.
 
@@ -46,7 +48,7 @@ The same build also ships for Windows ARM64, a target the project has published 
 
 ## How to install
 
-1. Press the download button on this page and save the installer for your Windows edition, 32-bit or 64-bit, from the landing page.
+1. Save the installer (or a portable ZIP/7z) for your Windows edition - 32-bit, 64-bit or ARM64 - from the official download page.
 2. Run the setup, pick the interface language and components, and let the wizard finish. The whole install takes under a minute.
 3. Launch VLC and drop a media file onto the window, or use Media -> Open File / Open Network Stream for files, discs, URLs and capture devices.
 4. Adjust playback from the bottom toolbar and right-click menus: switch audio and subtitle tracks, apply effects under Tools -> Effects and Filters, or set bookmarks in Playback.
@@ -56,7 +58,7 @@ The same build also ships for Windows ARM64, a target the project has published 
 
 | Component | Supported | Preferred |
 |---|---|---|
-| Operating System | Windows XP SP3, Vista, 7, 8, 8.1, 10 or 11 (32-bit and 64-bit) | Windows 10/11 x64 |
+| Operating System | Windows XP SP3, Vista, 7, 8, 8.1, 10 or 11 (32-bit and 64-bit) | Windows 10 and 11 x64 |
 | Processor | Pentium 4 / Athlon 64 class CPU with SSE2 | Multi-core CPU with hardware decoding (GPU) |
 | Memory (RAM) | 512 MB minimum | 2 GB or more for HD/4K playback |
 | Disk Space | About 120 MB free for the application | SSD with space for recordings and conversions |
@@ -111,7 +113,21 @@ Completely. Playback, conversion, ripping and streaming need no account, no inte
 <details>
 <summary>Where can I download VLC Media Player 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the VLC Media Player 2026 3.0.24 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: vlc 2026 free download, vlc 2026 download for Windows.
+VideoLAN's Windows download page lists the 3.0.24 installer plus portable ZIP and 7z archives for win32, win64 and winarm64. Pick the package for your Windows architecture; requirements, install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Can I use VLC without installing it?</summary>
+
+Yes. VideoLAN publishes ZIP and 7z packages for Windows: extract the archive and run vlc.exe from the folder. Copy your settings folder if you want preferences to travel with it.
+
+</details>
+
+<details>
+<summary>How do I load subtitles for an MKV file?</summary>
+
+Select an embedded subtitle track in Subtitle -> Subtitle Track, or use Subtitle -> Add Subtitle File for an external SRT. Check the selected track before changing playback settings.
 
 </details>
 

@@ -34,12 +34,12 @@ ul.guides li{margin:.45rem 0}
 <main>
 <h1>VLC Media Player 2026 FAQ</h1>
 <p class="lead">Answers to the most common questions about VLC Media Player 2026 3.0.24 on Windows.</p>
-<h2>Is VLC Media Player really free?</h2>
-<p>Yes. VLC is developed by the non-profit VideoLAN project and released under the GPL; it contains no ads, no tracking and no paid tiers. This repository only documents the software and does not host the official installer.</p><h2>Do I need to install codec packs for VLC to play my files?</h2>
-<p>No. All common audio and video codecs are compiled into the player itself, so a fresh VLC install opens MKV, MP4, AVI, MOV, FLAC and most other formats immediately.</p><h2>What is new in VLC 3.0.24?</h2>
-<p>Released 22 September 2026, it is the biggest security update in VLC&#x27;s history with over 130 fixes, an FFmpeg upgrade to 8.1.2, ATRAC3/ATRAC9 decoding, CEA-708 captions in MP4, SRT listener mode and a fix for slow Windows startup after DST changes.</p><h2>Can VLC play 4K and HDR video smoothly?</h2>
-<p>Yes, when hardware decoding is available. VLC 3.x enables GPU-accelerated decoding by default, so modern CPUs and GPUs handle 4K, 8K, 10-bit and HDR content without stutter.</p><h2>Does VLC work offline and without registration?</h2>
-<p>Completely. Playback, conversion, ripping and streaming all work with no account, no internet connection and no telemetry — the installer runs offline and updates are optional.</p>
+<h2>Which VLC package should I install on 64-bit Windows?</h2>
+<p>For Intel or AMD 64-bit Windows use the win64 installer; on Windows on Arm pick winarm64. The portable ZIP or 7z keeps the player in a folder without installing.</p><h2>Can I use VLC without installing it?</h2>
+<p>Yes. VideoLAN publishes portable ZIP and 7z archives: extract the archive and run vlc.exe from inside that folder. Keep the whole folder together — the player needs modules and plugins next to the executable.</p><h2>Audio plays but the picture stays black on HEVC files</h2>
+<p>Change two settings under Tools → Preferences: Input / Codecs → Hardware-accelerated decoding to Disable, and Video → Output to Direct3D11. Test the same file in another player to compare.</p><h2>How do I load subtitles for an MKV or MP4 file?</h2>
+<p>Open Subtitle → Subtitle Track for embedded tracks, or Subtitle → Add Subtitle File to attach an external .srt. VLC also matches subtitle files that share the video&#x27;s file name.</p><h2>4K video stutters or audio crackles on a laptop</h2>
+<p>Set Video → Output to Direct3D11, add vlc.exe to Windows Settings → System → Display → Graphics and choose High performance. Test a local file before blaming network streams or subtitles.</p>
 <p>Still stuck? See <a href="troubleshooting.html">troubleshooting</a> or the <a href="https://github.com/CardinalStep/vlc-2026-offline-setup-download">repository</a>.</p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/CardinalStep/vlc-2026-offline-setup-download">Repository</a> · <a href="index.html">Home</a></footer>
